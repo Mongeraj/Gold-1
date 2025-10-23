@@ -1,0 +1,2 @@
+# Gold-1
+BOT FOR GOLD
